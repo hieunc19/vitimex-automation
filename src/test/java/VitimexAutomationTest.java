@@ -14,9 +14,9 @@ class VitimexAutomationTest {
         }
         WebDriver driver = new ChromeDriver(options);
         try {
-            driver.get("https://vitimex.com.vn/");
-            assertTrue(driver.getCurrentUrl().startsWith("https://vitimex.com.vn"),
-                    "Trình duyệt cần mở được trang Vitimex");
+            driver.get("https://caodang.fpt.edu.vn/");
+            assertTrue(driver.getCurrentUrl().startsWith("https://caodang.fpt.edu.vn/"),
+                    "Trình duyệt cần mở được trang CaoDangFPT");
         } finally {
             driver.quit();
         }
