@@ -27,3 +27,4 @@ Workflow ở `.github/workflows/ci.yml` thực hiện:
 3. Nói rõ workflow được kích hoạt bởi sự kiện `push` hoặc `pull_request` trên `main`.
 4. Để minh họa kiểm thử phát hiện lỗi, tạm sửa assertion trong test thành điều kiện sai, chạy `mvn test` để thấy test đỏ. Hoàn tác thay đổi, chạy lại để thấy xanh.
 5. Khi push một commit mới, quay lại **Actions** để quan sát GitHub tự chạy workflow lần nữa.
+# vitimex-automation
